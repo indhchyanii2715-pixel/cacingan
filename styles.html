@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCacing - Belajar Tentang Cacingan!</title>
+    <style>
+        /* Reset dan font */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(135deg, #ffe6f7, #e6f7ff, #f7ffe6, #f0e6ff);
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(45deg, #ffb3ba, #bae1ff, #baffc9, #d4baff);
+            padding: 20px;
+            text-align: center;
+            animation: slideIn 1s ease-out;
+        }
+        header h1 {
+            font-size: 3em;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        /* Animasi slide in */
+        @keyframes slideIn {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* Section umum */
+        section {
+            padding: 40px 20px;
+            margin: 20px auto;
+            max-width: 800px;
+            background: rgba(255,255,255,0.8);
+            border-radius: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        /* Animasi fade in */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* Intro */
+        .intro {
+            text-align: center;
+        }
+        .intro h2 {
+            font-size: 2.5em;
+            color: #ff6b9d;
+            margin-bottom: 20px;
+        }
+        .intro p {
+            font-size: 1.2em;
+            color: #666;
+        }
+
+        /* Info */
+        .info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .card {
+            background: linear-gradient(45deg, #ffeaa7, #fab1a0, #a29bfe, #fd79a8);
+            width: 45%;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .card h3 {
+            font-size: 1.5em;
+            color: #fff;
+        }
+        .card p {
+            color: #fff;
+            margin-top: 10px;
+        }
+
+        /* Quiz */
+        .quiz {
+            text-align: center;
+        }
+        .quiz h2 {
+            font-size: 2.5em;
+            color: #00cec9;
+            margin-bottom: 20px;
+        }
+        .question {
+            background: linear-gradient(45deg, #74b9ff, #a29bfe, #fd79a8, #ffeaa7);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 15px;
+            animation: bounceIn 1s ease-out;
+        }
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .question h3 {
+            color: #fff;
+            margin-bottom: 10px;
+        }
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .option {
+            background: rgba(255,255,255,0.8);
+            padding: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        .option:hover {
+            background: #ffeaa7;
+        }
+        .option.correct {
+            background: #55efc4;
+        }
+        .option.wrong {
+            background: #fd79a8;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(45deg, #ffb3ba, #bae1ff, #baffc9, #d4baff);
+            padding: 20px;
+            text-align: center;
+            color: #fff;
+            animation: slideUp 1s ease-out;
+        }
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* Responsif */
+        @media (max-width: 600px) {
+            .card {
+                width: 100%;
+            }
+            header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌟 EduCacing - Belajar Tentang Cacingan! 🌟</h1>
+    </header>
+
+    <section class="intro">
+        <h2>Hai Teman-teman!</h2>
+        <p>Selamat datang di website seru tentang cacingan! Kita akan belajar apa itu cacingan, bagaimana mencegahnya, dan bermain quiz yang menyenangkan. Mari mulai petualangan kesehatan kita! 🐛✨</p>
+    </section>
+
+    <section class="info">
+        <div class="card">
+            <h3>Apa Itu Cacingan? 🐛</h3>
+            <p>Cacingan adalah penyakit yang disebabkan oleh cacing kecil di dalam perut. Mereka bisa masuk ke tubuh kita dari makanan atau air yang kotor. Jangan khawatir, kita bisa cegahnya!</p>
+        </div>
+        <div class="card">
+            <h3>Gejala Cacingan 😷</h3>
+            <p>Perut sakit, mual, atau badan lemas. Kadang-kadang kita bisa melihat cacing di kotoran. Jika ada gejala, segera ke dokter ya!</p>
+        </div>
+        <div class="card">
+            <h3>Cara Mencegah 🚫</h3>
+            <p>Cuci tangan sebelum makan, makan sayur dan buah yang bersih, jangan makan makanan mentah dari jalanan. Minum air matang dan jaga kebersihan!</p>
+        </div>
+        <div class="card">
+            <h3>Pengobatan 💊</h3>
+            <p>Jika terkena cacingan, dokter akan memberikan obat khusus. Jangan minum obat sembarangan, selalu konsultasi dengan dokter atau orang tua!</p>
+        </div>
+    </section>
+
+    <section class="quiz">
+        <h2>Quiz Seru! 🧠</h2>
+        <div class="question">
+            <h3>Pertanyaan 1: Apa yang harus kita lakukan sebelum makan?</h3>
+            <div class="options">
+                <div class="option" onclick="checkAnswer(this, 'correct')">Cuci tangan</div>
+                <div class="option" onclick="checkAnswer(this, 'wrong')">Main lumpur</div>
+                <div class="option" onclick="checkAnswer(this, 'wrong')">Tidur siang</div>
+            </div>
+        </div>
+        <div class="question">
+            <h3>Pertanyaan 2: Dimana cacing bisa masuk ke tubuh?</h3>
+            <div class="options">
+                <div class="option" onclick="checkAnswer(this, 'wrong')">Dari udara</div>
+                <div class="option" onclick="checkAnswer(this, 'correct')">Dari makanan kotor</div>
+                <div class="option" onclick="checkAnswer(this, 'wrong')">Dari sinar matahari</div>
+            </div>
+        </div>
+        <div class="question">
+            <h3>Pertanyaan 3: Apa gejala cacingan?</h3>
+            <div class="options">
+                <div class="option" onclick="checkAnswer(this, 'correct')">Perut sakit</div>
+                <div class="option" onclick="checkAnswer(this, 'wrong')">Mata merah</div>
+                <div class="option" onclick="checkAnswer(this, 'wrong')">Telinga gatal</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Terima kasih sudah belajar! Ingat, kesehatan itu penting. Dibuat dengan cinta untuk anak-anak. 😊</p>
+    </footer>
+
+    <script>
+        function checkAnswer(element, type) {
+            if (type === 'correct') {
+                element.classList.add('correct');
+                alert('Benar! Kamu hebat! 🎉');
+            } else {
+                element.classList.add('wrong');
+                alert('Salah, coba lagi! 💪');
+            }
+        }
+    </script>
+</body>
+</html>
